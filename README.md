@@ -141,6 +141,7 @@
 | **context7** | 实时拉取最新库/框架文档 | `⭐ 精选` |
 | **exa** | 语义化网页搜索与内容抓取 | `⭐ 精选` |
 | **Playwright** | 浏览器自动化（测试/抓取/表单） | `⭐ 精选` |
+| **[Leadsets](https://github.com/leadsets/leadsets-mcp)** | B2B 联系人与企业检索、数据丰富、邮箱验证与网页抓取（远程 MCP + [GTM Skills](https://github.com/leadsets/leadsets-skills)） | `⭐ 精选` |
 
 ---
 
