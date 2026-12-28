@@ -141,6 +141,7 @@
 | **context7** | 实时拉取最新库/框架文档 | `⭐ 精选` |
 | **exa** | 语义化网页搜索与内容抓取 | `⭐ 精选` |
 | **Playwright** | 浏览器自动化（测试/抓取/表单） | `⭐ 精选` |
+| **[LinkedCamp MCP](https://github.com/LinkedCamp/linkedcamp-mcp)** | LinkedIn 与邮件外联：创建营销活动、编写序列、管理线索、处理统一收件箱回复并拉取报告（远程 MCP，133 个工具） | `☁️ 远程` |
 
 ---
 
